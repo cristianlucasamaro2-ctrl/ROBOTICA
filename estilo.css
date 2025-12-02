@@ -1,0 +1,40 @@
+@charset "UTF-8";
+* {
+    box-sizing: border-box;
+
+}
+body {
+    padding: 0;
+    margin: 0;
+    background: rgb(198, 215, 186);
+    font-family: 'Nunito sans',sans-serif;
+}
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0d7e3e;
+    height: 80px;
+    text-align: center;
+}
+header h1 {
+    font-size: 40px;
+    color: white;
+    font-family: 'Yesteryer, cursive';
+    font-weight: normal;
+}
+.introducao{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    padding: 20px 0;
+    box-sizing:  border-box;
+    flex-wrap: wrap;
+    height: 35%;
+}
+.conceito {
+    flex:  1 1 45%;
+    max-width: 70%;
+    max-height: ;
+}
